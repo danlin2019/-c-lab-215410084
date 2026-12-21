@@ -2,7 +2,7 @@
 #define GRADE_H
 
 /* ★ 請改成你的學號與姓名(會顯示在網頁上) */
-#define AUTHOR "學號 000000000 王小明"
+#define AUTHOR "學號 215410084 林鈞鼎"
 
 #define MAX_N 100
 
@@ -29,3 +29,5 @@ void swap(int *x, int *y);         /* 傳址:真的交換呼叫端的變數 */
 void bubble_sort(int a[], int n);
 
 #endif
+
+
