@@ -28,6 +28,15 @@ void swap(int *x, int *y);         /* 傳址:真的交換呼叫端的變數 */
 /* Level 5 泡沫排序(由小到大),必須使用 swap() */
 void bubble_sort(int a[], int n);
 
+/* B1 開根號乘以十（0～100 分，回傳整數） */
+int curve(int score);
+
+/* B5 計算交換次數 */
+void bubble_sort_count(int a[], int n, int *swaps);
+
+/* B7 提早結束，帶回交換次數與執行輪數 */
+void bubble_sort_early(int a[], int n, int *swaps, int *rounds);
+
 #endif
 
 

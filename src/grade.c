@@ -126,3 +126,70 @@ void bubble_sort(int a[], int n)
         }
     }
 }
+
+/* ===== B1 開根號乘以十 ===== */
+int curve(int score)
+{
+    int result = 0;
+
+    /* sqrt(score) * 10 等於 sqrt(score * 100) */
+    while ((result + 1) * (result + 1) <= score * 100)
+    {
+        result++;
+    }
+
+    return result;
+}
+
+/* ===== B5 計算交換次數 ===== */
+void bubble_sort_count(int a[], int n, int *swaps)
+{
+    int i;
+    int j;
+
+    *swaps = 0;
+
+    for (i = 0; i < n - 1; i++)
+    {
+        for (j = 0; j < n - 1 - i; j++)
+        {
+            if (a[j] > a[j + 1])
+            {
+                swap(&a[j], &a[j + 1]);
+                (*swaps)++;
+            }
+        }
+    }
+}
+
+/* ===== B7 提早結束的泡沫排序 ===== */
+void bubble_sort_early(int a[], int n, int *swaps, int *rounds)
+{
+    int i;
+    int j;
+    int swapped;
+
+    *swaps = 0;
+    *rounds = 0;
+
+    for (i = 0; i < n - 1; i++)
+    {
+        swapped = 0;
+        (*rounds)++;
+
+        for (j = 0; j < n - 1 - i; j++)
+        {
+            if (a[j] > a[j + 1])
+            {
+                swap(&a[j], &a[j + 1]);
+                (*swaps)++;
+                swapped = 1;
+            }
+        }
+
+        if (swapped == 0)
+        {
+            break;
+        }
+    }
+}
